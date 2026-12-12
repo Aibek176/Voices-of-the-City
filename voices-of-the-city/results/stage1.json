@@ -1,0 +1,503 @@
+{
+  "eda": {
+    "rows": 5020,
+    "unique_sentences": 1004,
+    "per_language": {
+      "en": 1004,
+      "ru": 1004,
+      "kk": 1004,
+      "tr": 1004,
+      "de": 1004
+    },
+    "per_topic": {
+      "science/technology": 1260,
+      "travel": 990,
+      "politics": 730,
+      "sports": 610,
+      "health": 550,
+      "entertainment": 465,
+      "geography": 415
+    },
+    "median_chars": {
+      "de": 144.0,
+      "en": 124.0,
+      "kk": 128.0,
+      "ru": 137.0,
+      "tr": 128.0
+    },
+    "duplicates": 0
+  },
+  "choice": {
+    "raw": {
+      "votes": {
+        "silhouette": 14,
+        "davies_bouldin": 2,
+        "calinski_harabasz": 2,
+        "stability_ari": 2
+      },
+      "k": 2,
+      "table": [
+        {
+          "k": 2,
+          "silhouette": 0.0826302021741867,
+          "davies_bouldin": 1.5042392921464605,
+          "calinski_harabasz": 521.4141629995339,
+          "stability_ari": 0.9979197636272634
+        },
+        {
+          "k": 3,
+          "silhouette": 0.0877932757139206,
+          "davies_bouldin": 3.8035644740870347,
+          "calinski_harabasz": 358.93197124011294,
+          "stability_ari": 0.9655929297425448
+        },
+        {
+          "k": 4,
+          "silhouette": 0.0964105948805809,
+          "davies_bouldin": 3.957632242733557,
+          "calinski_harabasz": 290.0710778454588,
+          "stability_ari": 0.9451782264429646
+        },
+        {
+          "k": 5,
+          "silhouette": 0.10069555789232254,
+          "davies_bouldin": 3.878155838842397,
+          "calinski_harabasz": 240.67408290275426,
+          "stability_ari": 0.8051044740360815
+        },
+        {
+          "k": 6,
+          "silhouette": 0.1010686382651329,
+          "davies_bouldin": 3.8928807010252533,
+          "calinski_harabasz": 211.49921888974765,
+          "stability_ari": 0.8403228234849804
+        },
+        {
+          "k": 7,
+          "silhouette": 0.10346385091543198,
+          "davies_bouldin": 3.878814177932905,
+          "calinski_harabasz": 190.01393236287993,
+          "stability_ari": 0.7153997330553266
+        },
+        {
+          "k": 8,
+          "silhouette": 0.10688556730747223,
+          "davies_bouldin": 3.7653610886857902,
+          "calinski_harabasz": 174.91405972580932,
+          "stability_ari": 0.7763459128254055
+        },
+        {
+          "k": 9,
+          "silhouette": 0.10818464308977127,
+          "davies_bouldin": 3.7383632600615098,
+          "calinski_harabasz": 160.51377293271622,
+          "stability_ari": 0.7316853885127903
+        },
+        {
+          "k": 10,
+          "silhouette": 0.10591764748096466,
+          "davies_bouldin": 3.6578044962513525,
+          "calinski_harabasz": 149.14346119119926,
+          "stability_ari": 0.7058628138440078
+        },
+        {
+          "k": 11,
+          "silhouette": 0.10723399370908737,
+          "davies_bouldin": 3.670148897152229,
+          "calinski_harabasz": 139.8406673924391,
+          "stability_ari": 0.6288035631912402
+        },
+        {
+          "k": 12,
+          "silhouette": 0.10941760241985321,
+          "davies_bouldin": 3.6005708081550556,
+          "calinski_harabasz": 132.77186918001948,
+          "stability_ari": 0.6933928288019655
+        },
+        {
+          "k": 13,
+          "silhouette": 0.10904120653867722,
+          "davies_bouldin": 3.6682762317267485,
+          "calinski_harabasz": 125.39423285079432,
+          "stability_ari": 0.670164595034385
+        },
+        {
+          "k": 14,
+          "silhouette": 0.11075825244188309,
+          "davies_bouldin": 3.5577253035540815,
+          "calinski_harabasz": 119.07687248475008,
+          "stability_ari": 0.7131319150806403
+        },
+        {
+          "k": 15,
+          "silhouette": 0.10941746830940247,
+          "davies_bouldin": 3.530022688627177,
+          "calinski_harabasz": 114.46051598666736,
+          "stability_ari": 0.6666315439171202
+        }
+      ]
+    },
+    "pca50": {
+      "votes": {
+        "silhouette": 2,
+        "davies_bouldin": 2,
+        "calinski_harabasz": 2,
+        "stability_ari": 2
+      },
+      "k": 2,
+      "table": [
+        {
+          "k": 2,
+          "silhouette": 0.16796875,
+          "davies_bouldin": 1.2104717242049297,
+          "calinski_harabasz": 788.8827900853681,
+          "stability_ari": 0.9979194855464428
+        },
+        {
+          "k": 3,
+          "silhouette": 0.12487081438302994,
+          "davies_bouldin": 3.0647945448163907,
+          "calinski_harabasz": 552.7413879908977,
+          "stability_ari": 0.9615804413120926
+        },
+        {
+          "k": 4,
+          "silhouette": 0.13053719699382782,
+          "davies_bouldin": 3.145196254190427,
+          "calinski_harabasz": 452.89858267043,
+          "stability_ari": 0.9533077475114254
+        },
+        {
+          "k": 5,
+          "silhouette": 0.1286901980638504,
+          "davies_bouldin": 3.097183150578778,
+          "calinski_harabasz": 377.07155649100196,
+          "stability_ari": 0.6524006500587881
+        },
+        {
+          "k": 6,
+          "silhouette": 0.12840688228607178,
+          "davies_bouldin": 3.277855135335813,
+          "calinski_harabasz": 330.31218081083153,
+          "stability_ari": 0.5848642414238282
+        },
+        {
+          "k": 7,
+          "silhouette": 0.13322727382183075,
+          "davies_bouldin": 3.1425857612352854,
+          "calinski_harabasz": 303.93294265544284,
+          "stability_ari": 0.7289926358885852
+        },
+        {
+          "k": 8,
+          "silhouette": 0.13740140199661255,
+          "davies_bouldin": 2.998345485257528,
+          "calinski_harabasz": 281.20707458386295,
+          "stability_ari": 0.8324883922285938
+        },
+        {
+          "k": 9,
+          "silhouette": 0.13858181238174438,
+          "davies_bouldin": 2.9839257340301875,
+          "calinski_harabasz": 259.3574202757682,
+          "stability_ari": 0.7732682366261637
+        },
+        {
+          "k": 10,
+          "silhouette": 0.14006830751895905,
+          "davies_bouldin": 2.871640488356305,
+          "calinski_harabasz": 241.99714793623858,
+          "stability_ari": 0.6987089465598666
+        },
+        {
+          "k": 11,
+          "silhouette": 0.14007435739040375,
+          "davies_bouldin": 2.830359557321115,
+          "calinski_harabasz": 228.008604562127,
+          "stability_ari": 0.6934107534304678
+        },
+        {
+          "k": 12,
+          "silhouette": 0.13944058120250702,
+          "davies_bouldin": 2.892637837523423,
+          "calinski_harabasz": 216.2741724026519,
+          "stability_ari": 0.7201998691844718
+        },
+        {
+          "k": 13,
+          "silhouette": 0.14242520928382874,
+          "davies_bouldin": 2.8497037398559852,
+          "calinski_harabasz": 205.39319033800334,
+          "stability_ari": 0.6680979909631322
+        },
+        {
+          "k": 14,
+          "silhouette": 0.14395904541015625,
+          "davies_bouldin": 2.7682305576666644,
+          "calinski_harabasz": 196.93929791007943,
+          "stability_ari": 0.720722100938642
+        },
+        {
+          "k": 15,
+          "silhouette": 0.13829386234283447,
+          "davies_bouldin": 2.868770791052175,
+          "calinski_harabasz": 186.4150245441191,
+          "stability_ari": 0.6954511694821683
+        }
+      ]
+    },
+    "umap10": {
+      "votes": {
+        "silhouette": 2,
+        "davies_bouldin": 2,
+        "calinski_harabasz": 7,
+        "stability_ari": 2
+      },
+      "k": 2,
+      "table": [
+        {
+          "k": 2,
+          "silhouette": 0.6024694442749023,
+          "davies_bouldin": 0.3998307777083306,
+          "calinski_harabasz": 5248.980677992839,
+          "stability_ari": 1.0
+        },
+        {
+          "k": 3,
+          "silhouette": 0.44186174869537354,
+          "davies_bouldin": 0.9012783743696587,
+          "calinski_harabasz": 5780.989812400502,
+          "stability_ari": 0.9981379114183773
+        },
+        {
+          "k": 4,
+          "silhouette": 0.47204628586769104,
+          "davies_bouldin": 0.8083910875186464,
+          "calinski_harabasz": 6475.803468630658,
+          "stability_ari": 0.9967576742874508
+        },
+        {
+          "k": 5,
+          "silhouette": 0.505801260471344,
+          "davies_bouldin": 0.7395046539863807,
+          "calinski_harabasz": 6399.111409886413,
+          "stability_ari": 0.8973543880219299
+        },
+        {
+          "k": 6,
+          "silhouette": 0.5090631246566772,
+          "davies_bouldin": 0.7890284561557747,
+          "calinski_harabasz": 6800.476375057428,
+          "stability_ari": 0.871039962395954
+        },
+        {
+          "k": 7,
+          "silhouette": 0.5529690384864807,
+          "davies_bouldin": 0.6523371620950635,
+          "calinski_harabasz": 8028.545504854169,
+          "stability_ari": 0.9966156147194176
+        },
+        {
+          "k": 8,
+          "silhouette": 0.5129937529563904,
+          "davies_bouldin": 0.7849700380916818,
+          "calinski_harabasz": 7906.938022367612,
+          "stability_ari": 0.9607733261621154
+        },
+        {
+          "k": 9,
+          "silhouette": 0.5045416951179504,
+          "davies_bouldin": 0.8051520948945261,
+          "calinski_harabasz": 7671.788912582805,
+          "stability_ari": 0.8444304222721414
+        },
+        {
+          "k": 10,
+          "silhouette": 0.5010569095611572,
+          "davies_bouldin": 0.7948274548971969,
+          "calinski_harabasz": 7490.170316660505,
+          "stability_ari": 0.8495369800923553
+        },
+        {
+          "k": 11,
+          "silhouette": 0.5065544843673706,
+          "davies_bouldin": 0.8159594087670109,
+          "calinski_harabasz": 7261.608035841223,
+          "stability_ari": 0.7789947247558864
+        },
+        {
+          "k": 12,
+          "silhouette": 0.49998608231544495,
+          "davies_bouldin": 0.8456021955000844,
+          "calinski_harabasz": 7392.203024082259,
+          "stability_ari": 0.8374452989824788
+        },
+        {
+          "k": 13,
+          "silhouette": 0.4888802170753479,
+          "davies_bouldin": 0.8728326090160391,
+          "calinski_harabasz": 7344.508693868804,
+          "stability_ari": 0.8187955781711361
+        },
+        {
+          "k": 14,
+          "silhouette": 0.49953019618988037,
+          "davies_bouldin": 0.8221189602628857,
+          "calinski_harabasz": 7302.548961930788,
+          "stability_ari": 0.8722000481708895
+        },
+        {
+          "k": 15,
+          "silhouette": 0.4853820204734802,
+          "davies_bouldin": 0.8066355420692969,
+          "calinski_harabasz": 7173.412302928432,
+          "stability_ari": 0.8111979986665926
+        }
+      ]
+    }
+  },
+  "comparison": [
+    {
+      "space": "raw",
+      "method": "kmeans",
+      "k": 2,
+      "silhouette": 0.0826302021741867,
+      "nmi_language": 0.24559499315577965,
+      "nmi_topic": 0.0018294733692083111
+    },
+    {
+      "space": "raw",
+      "method": "agglomerative",
+      "k": 2,
+      "silhouette": 0.08141747862100601,
+      "nmi_language": 0.24726798278878853,
+      "nmi_topic": 0.0023913079932108188
+    },
+    {
+      "space": "pca50",
+      "method": "kmeans",
+      "k": 2,
+      "silhouette": 0.16796875,
+      "nmi_language": 0.24656248607538717,
+      "nmi_topic": 0.0018723406327354893
+    },
+    {
+      "space": "pca50",
+      "method": "agglomerative",
+      "k": 2,
+      "silhouette": 0.16701926290988922,
+      "nmi_language": 0.24470259203735953,
+      "nmi_topic": 0.002195472711414442
+    },
+    {
+      "space": "umap10",
+      "method": "kmeans",
+      "k": 2,
+      "silhouette": 0.6024694442749023,
+      "nmi_language": 0.24433314191126537,
+      "nmi_topic": 0.0020534619345374005
+    },
+    {
+      "space": "umap10",
+      "method": "agglomerative",
+      "k": 2,
+      "silhouette": 0.6024694442749023,
+      "nmi_language": 0.24433314191126537,
+      "nmi_topic": 0.0020534619345374005
+    }
+  ],
+  "fixed_k": [
+    {
+      "space": "raw",
+      "k": 5,
+      "nmi_lang": "0.153 ± 0.001",
+      "nmi_topic": "0.334 ± 0.023"
+    },
+    {
+      "space": "raw",
+      "k": 7,
+      "nmi_lang": "0.137 ± 0.001",
+      "nmi_topic": "0.407 ± 0.006"
+    },
+    {
+      "space": "pca50",
+      "k": 5,
+      "nmi_lang": "0.153 ± 0.001",
+      "nmi_topic": "0.335 ± 0.017"
+    },
+    {
+      "space": "pca50",
+      "k": 7,
+      "nmi_lang": "0.138 ± 0.000",
+      "nmi_topic": "0.401 ± 0.005"
+    },
+    {
+      "space": "umap10",
+      "k": 5,
+      "nmi_lang": "0.157 ± 0.001",
+      "nmi_topic": "0.405 ± 0.019"
+    },
+    {
+      "space": "umap10",
+      "k": 7,
+      "nmi_lang": "0.141 ± 0.000",
+      "nmi_topic": "0.433 ± 0.000"
+    }
+  ],
+  "final_k": 2,
+  "stability_20_bootstrap": {
+    "mean": 1.0,
+    "std": 0.0
+  },
+  "profiles": [
+    {
+      "cluster": 0,
+      "size": 631,
+      "top_words": "және, немесе, үшін, мүмкін, болып, басқа, болады, табылады",
+      "language": {
+        "kk": 1.0,
+        "ru": 0.0,
+        "tr": 0.0
+      },
+      "topic": {
+        "science/technology": 0.26,
+        "travel": 0.24,
+        "health": 0.14
+      },
+      "representative": "Күн ыстығының әсерінен саяхаттаушылар су (немесе басқа заттардың) елесін беретін мираж құбылысын басынан өткізуі мүмкін."
+    },
+    {
+      "cluster": 1,
+      "size": 4389,
+      "top_words": "eine, that, için, sich, with, dass, daha, oder",
+      "language": {
+        "en": 0.23,
+        "de": 0.23,
+        "ru": 0.23
+      },
+      "topic": {
+        "science/technology": 0.25,
+        "travel": 0.19,
+        "politics": 0.15
+      },
+      "representative": "Sıklıkla sizinkine benzer seyahatleri ayarlayan bir acenta kullanmak daha iyi olabilir."
+    }
+  ],
+  "null_model": {
+    "shuffled": {
+      "silhouette_umap": 0.08681321144104004,
+      "stability_umap": 0.6717632684359859,
+      "silhouette_raw": 0.00420374097302556
+    },
+    "gaussian": {
+      "silhouette_umap": 0.418826658565444,
+      "stability_umap": 0.9825970229111581,
+      "silhouette_raw": 0.059673221218696774
+    },
+    "real": {
+      "silhouette_umap": 0.6024694442749023,
+      "stability_umap": 1.0,
+      "silhouette_raw": 0.0826302021741867
+    }
+  }
+}

@@ -1,0 +1,7 @@
+In March 2016 Microsoft released Tay, a Twitter chatbot aimed at young users in the US and designed to learn from conversations. Within hours, coordinated users fed it racist and abusive content, partly through a "repeat after me" behaviour, and Tay began posting offensive messages. Microsoft took it offline less than a day after launch and apologised.
+
+The failure was not one bad model weight. The system trusted its input stream: live user text influenced future output with weak filtering, no rate limits against coordinated groups, and no human gate. The team had not treated deliberate abuse as a normal operating condition.
+
+Link to this project. Our router also faces an open input channel. It does not generate text and does not learn online, which removes Tay's main failure path. The risk remains at retraining time: if new hotline messages are labelled automatically by the current router and fed back, a coordinated campaign (or simply one language community the model misreads) can shift the classes. Our drift simulation shows what the monitor sees when slang or a new topic arrives (table in Stage 4); the monitor only raises a flag, it cannot tell malicious drift from honest change.
+
+Controls we adopt: no online learning; retraining only on human-reviewed labels; a manual queue for low-confidence messages; per-language metrics checked before release; a tested rollback to the previous model file.

@@ -1,0 +1,12 @@
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+
+[tool.pytest.ini_options]
+filterwarnings = ["ignore::FutureWarning", "ignore::DeprecationWarning"]
+pythonpath = ["."]
+
+[tool.ruff.lint.per-file-ignores]
+"src/stage3.py" = ["E501"]

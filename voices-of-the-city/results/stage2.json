@@ -1,0 +1,89 @@
+{
+  "vae": {
+    "frechet": "0.284 ± 0.006",
+    "modes_covered": "20.000 ± 0.000",
+    "mode_tv_distance": "0.119 ± 0.010",
+    "unique_nn_fraction": "0.392 ± 0.005",
+    "tstr_macro_f1": "0.788 ± 0.010",
+    "closer_to_train_share": "0.785 ± 0.004",
+    "min_nn_distance": "0.016 ± 0.002",
+    "exact_copies": "0.000 ± 0.000"
+  },
+  "gan": {
+    "frechet": "0.589 ± 0.013",
+    "modes_covered": "19.600 ± 0.490",
+    "mode_tv_distance": "0.174 ± 0.020",
+    "unique_nn_fraction": "0.327 ± 0.007",
+    "tstr_macro_f1": "0.806 ± 0.007",
+    "closer_to_train_share": "0.623 ± 0.015",
+    "min_nn_distance": "0.153 ± 0.044",
+    "exact_copies": "0.000 ± 0.000"
+  },
+  "train_real_test_real_f1": 0.8121336132480976,
+  "frechet_real_train_vs_test": 0.13617079502110213,
+  "beta_sweep": [
+    {
+      "beta": 0.1,
+      "recon_mse": 0.17217354476451874,
+      "kl": 71.61100769042969,
+      "active_dims": 32,
+      "frechet": 0.32731335402367717
+    },
+    {
+      "beta": 0.5,
+      "recon_mse": 0.23951280117034912,
+      "kl": 28.594257354736328,
+      "active_dims": 24,
+      "frechet": 0.25869524629675605
+    },
+    {
+      "beta": 1.0,
+      "recon_mse": 0.2978615164756775,
+      "kl": 18.074735641479492,
+      "active_dims": 17,
+      "frechet": 0.2758240035307987
+    },
+    {
+      "beta": 2.0,
+      "recon_mse": 0.3994190990924835,
+      "kl": 9.869202613830566,
+      "active_dims": 14,
+      "frechet": 0.34171140048287574
+    },
+    {
+      "beta": 4.0,
+      "recon_mse": 0.5981643199920654,
+      "kl": 3.2502264976501465,
+      "active_dims": 14,
+      "frechet": 0.5640068426486871
+    }
+  ],
+  "interpolation": [
+    "Turkey is encircled by seas on three sides: the Aegean Sea to the west, the Black Sea to the north and the Mediterranean Sea to the south.",
+    "Turkey is encircled by seas on three sides: the Aegean Sea to the west, the Black Sea to the north and the Mediterranean Sea to the south.",
+    "Turkey is encircled by seas on three sides: the Aegean Sea to the west, the Black Sea to the north and the Mediterranean Sea to the south.",
+    "The surface of the Moon is made of rocks and dust. The outer layer of the Moon is called the crust.",
+    "The surface of the Moon is made of rocks and dust. The outer layer of the Moon is called the crust.",
+    "Ay'ın yüzeyi kayalardan ve tozdan oluşur. Ay'ın dış katmanına kabuk ismi verilir."
+  ],
+  "retrieval": {
+    "vae": {
+      "entertainment": "\"Лакша Сингх \"\"чхаппан бхог\"\" (елу алты дегенді білдіреді) өлеңін ұсынды. Ол әнді әнші Раджу Ханделвалмен бірге орындады.\"",
+      "geography": "\"Учёные из Национального центра ураганов предсказывают, что к среде \"\"Даниэль\"\" усилится до урагана.\"",
+      "health": "Помимо высокой температуры и боли в горле, я чувствую себя нормально и нахожусь в хорошей форме, чтобы выполнять свою работу в дистанционном режиме.",
+      "politics": "2016'da başkan adayı olacağına dair spekülasyonlar yapılıyor.",
+      "science/technology": "Кез келген жағдайда әуе компаниясына тікелей телефон соғып, брондауыңыз қажет.",
+      "sports": "Der moderne Fechtsport wird auf vielen Ebenen ausgeübt. Von Universitätsstudenten bis hin zu professionellen und olympischen Wettkämpfen.",
+      "travel": "Erwarten Sie nicht, dass die Dinge beim Reisen genau so sind wie „zuhause“. Umgangsformen, Gesetze, Essen, Verkehr, Unterkünfte, Standards, Spache und so weiter werden zu einem gewissen Grad anders sein als dort, wo Sie leben."
+    },
+    "gan": {
+      "entertainment": "Тау бөктеріндегі вулкандық белсенділікке қатысы жоқ күңгірт бұлттар туралы хабарланды.",
+      "geography": "Wissenschaftler haben Landformen entdeckt, welche die gesamte Mondoberfläche übersäen, als gelappte Böschungen bezeichnet werden und anscheinend durch das sehr langsame Schrumpfen des Mondes entstanden sind.",
+      "health": "Первоначально он был госпитализирован в госпитале Джеймса Педжета в Грейт-Ярмуте.",
+      "politics": "Халықаралық санкциялар жаңа ұшақтарды сатып алу мүмкін емес дегенді білдіреді.",
+      "science/technology": "Ми патологиялары мен іс-қимыл арасындағы байланыс ғалымдарды олардың зерттеулерінде қолдайды.",
+      "sports": "Skifahren ist eine beliebte Reisetätigkeit mit vielen Enthusiasten, gelegentlich auch als „Skipenner“ bekannt, die ihren gesamten Urlaub rund um das Skifahren an einem bestimmten Ort planen.",
+      "travel": "Эти требования часто могут зависеть от того, какие страны посещал или планирует посетить путешественник."
+    }
+  }
+}
